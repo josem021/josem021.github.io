@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Jxsph",
+    "image": "assets/img/icons-profile/Jxsph-icon.webp",
+    "link": "https://www.youtube.com/@Jxsph",
+    "alt": "Logo de Jxsph"
+  },
+  {
+    "id": 2,
+    "name": "Sahlokar",
+    "image": "assets/img/icons-profile/sahlokar-icon.webp",
+    "link": "https://www.youtube.com/@Sahlokar",
+    "alt": "Logo de Sahlokar"
+  },
+  {
+    "id": 3,
+    "name": "Datómata",
+    "image": "assets/img/icons-profile/Datomata-icon.webp",
+    "link": "https://www.youtube.com/@Datomata",
+    "alt": "Logo de Datómata"
+  },
+  {
+    "id": 4,
+    "name": "JM Vadillo",
+    "image": "assets/img/icons-profile/JMVadillo-icon.webp",
+    "link": "https://www.youtube.com/@JMVadillo",
+    "alt": "Logo de JM Vadillo"
+  }
+]
